@@ -1,0 +1,8 @@
+D:\VisualStudio\ConsoleApp_01\bin\Release\ConsoleApp_01.exe.config
+D:\VisualStudio\ConsoleApp_01\bin\Release\ConsoleApp_01.exe
+D:\VisualStudio\ConsoleApp_01\bin\Release\ConsoleApp_01.pdb
+D:\VisualStudio\ConsoleApp_01\obj\Release\ConsoleApp_01.csproj.AssemblyReference.cache
+D:\VisualStudio\ConsoleApp_01\obj\Release\ConsoleApp_01.csproj.SuggestedBindingRedirects.cache
+D:\VisualStudio\ConsoleApp_01\obj\Release\ConsoleApp_01.csproj.CoreCompileInputs.cache
+D:\VisualStudio\ConsoleApp_01\obj\Release\ConsoleApp_01.exe
+D:\VisualStudio\ConsoleApp_01\obj\Release\ConsoleApp_01.pdb
